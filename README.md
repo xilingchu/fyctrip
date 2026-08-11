@@ -2,8 +2,10 @@
 
 > **一句话**：我订错了酒店，这是我的错，我从第一天起就承认。
 > 我提了一个**不需要任何一方让步**的改期方案，48 天没有被推动。
-> 平台告诉我「酒店拒绝改期」；我飞到米兰，站在那家酒店的前台，工作人员告诉我「**没有人联系过我们**」。
+> 平台告诉我「酒店拒绝改期」；我飞到米兰，站在那家酒店的前台，工作人员当面说：「**We don't reject. We don't reject nothing.**」
 > 到今天为止，我没有拿到过任何一份能证明「酒店拒绝」的材料。
+
+**两段录音已收录在 [`audio/`](audio/)**，含机器转写原文与逐句文字稿。
 
 黑猫投诉编号：**17397508925**（公开可查）
 
@@ -57,9 +59,9 @@
 | 其后 | 换成管家昵昵。她书面写下：**「有看到之前有催促过主管，一直没有回应您」** | `evidence/04` |
 | 同上 | 承诺③：**「最晚会在今天北京时间 16：00 前在这个界面主动回复您」** | `evidence/04` |
 | 其后 | 换成管家冬咚，开场白重置为「您好，我是您的专属客服管家，请问有什么酒店相关的问题可以帮到您吗」 | `evidence/05` |
-| 电话中 | 客服来电。我再次要求出示酒店拒绝的凭据，电话里得到的答复是四个字：**商业机密** | 通话录音（见〈录音〉） |
+| **2026-06-09 17:47**（北京时间） | 客服来电，3 分 15 秒。我要求出示酒店拒绝的凭据，答复是「**我没有办法提供**」。同一通电话里，客服承认「**我们没有给酒店这样子的一个方案**」，并说「**每一通电话都是有录音的**」 | [`audio/01`](audio/01-客服来电.mp3) |
+| **2026-07-05 12:24**（米兰当地时间） | 我到米兰蒙特卡洛酒店前台当面核实（入住前一天） | [`audio/02`](audio/02-米兰酒店前台.mp3) |
 | 2026-07-06 | **入住日。这间房我一晚都没有住。** | `evidence/01` |
-| 2026-07 上旬 | 我到达意大利，走到蒙特卡洛酒店前台当面核实（具体日期见〈尚待确认〉） | 现场录音 |
 | 2026-07-10 16:48 | 投诉管家依燕：**「由于一直未有收到您的回复，会话将关闭」** | `evidence/06` |
 | 2026-07-26 14:22 | 携程主动再次联系，给出正式书面答复，并提出**单方面补偿 500 元现金** | `evidence/06` |
 | 至今 | 订单状态：**已完成**；咨询问题：**已解答** | `evidence/01` |
@@ -81,7 +83,9 @@
 | **携程** | 佣金照拿一分不少 + 差价那部分再抽一次；并且不用赔我后来那 500 元 | **不需要** |
 | **我** | 多付一百来块，拿到一间我住得上的房，不用白白损失 1650.95 | **不需要** |
 
-再往前想一步：**就算酒店那边真有阻力，携程手上还有一张牌**——把它准备赔给我的那 500 元拿去补给酒店，把改期促成。算下来它仍然更划算。
+再往前想一步：**就算酒店那边真有阻力，携程手上还有一张牌**——把它准备赔给我的那笔补偿拿去补给酒店，把改期促成。算下来它仍然更划算。
+
+这张牌我在电话里当面提过。客服的原话是：「**我们没有给酒店这样子的一个方案**」（见 [4.4](#44-那张没有打出去的牌我们没有给酒店这样子的一个方案)）。
 
 **这一步没有发生。**
 
@@ -102,25 +106,36 @@
 
 这一节是整件事的核心。**下面每一条都是两句原话的并列，不含任何推测。**
 
-### 4.1 携程说「多次跟酒店讲明」，酒店说「没有人联系过我们」
+### 4.1 携程说「酒店都是拒绝的」，酒店说「我们没有拒绝过」
 
 2026-07-26 14:22 携程的书面答复原文（`evidence/06`，一字未改）：
 
 > 尊敬的携程客人您好：关于您反馈的订单号 ██████ [意大利.米兰]蒙特卡洛酒店取消事宜，真的非常抱歉，**多次跟酒店讲明取消的原因**，也多次强调，您是携程重要客户。但是得到的回复确实**没有办法取消**。也尝试协调了是不是扣一部分**违约金**，最大化地减少的损失，回复还是不行。非常抱歉耽误您这么长时间也没有协商到一个满意的结果。故在协商无果的情况下，与公司申请由**携程单方面提供补偿 500 元现金补偿**，恳请您考虑，盼您回复 谢谢
 
-我在米兰蒙特卡洛酒店前台，把护照和订单递过去，问了一句：**你们有没有收到过，平台发来的、关于这张订单的改期申请？**
+电话里客服说得更具体（[`audio/01`](audio/01-客服来电.mp3) 02:16）：
 
-前台看了几秒钟，回答：**没有。没有人联系过我们。**
+> 这个订单从（您）投诉开始，我们都提出扣一部分违约金了……我们都提出扣一晚的房费，**人家都是拒绝的**
 
-然后他把柜台后的系统转过来给我看——**这张订单的来源写的不是携程，是 Expedia。**
-我又问：那 Expedia 联系过你们吗？**也没有。**
+2026 年 7 月 5 日，入住的前一天，我站在米兰蒙特卡洛酒店的前台，问了一句：
+
+> **我**：I want to switch the day from 3 to 6, but they say you reject. I just want to know why — **why you reject?**
+> **前台**：**We don't reject. We don't reject nothing.**
+
+两分钟后他又说了一次（[`audio/02`](audio/02-米兰酒店前台.mp3) 02:21）：
+
+> **前台**：This is the fact. **I don't refuse nothing.**
+
+他还告诉我两件我没料到的事：**这张订单是 Expedia 下给他的**，房费也是**从 Expedia 结算的**，他从没见过携程的钱；而且在他看来，**携程根本联系不到他**——
+
+> **前台**：Then Trip, **it's not possible to contact me, because I received the reservation from Expedia.** This is the fact.
+> **前台**：**I don't see this money. I see the money from Expedia.**
 
 ```
 携程说                          酒店说
-多次跟酒店讲明过        ✕       没有人联系过我们
+提过，人家都是拒绝的     ✕      We don't reject nothing
 ```
 
-**这两句话不可能同时是真的。**
+**这两边不可能同时是真的。**
 
 我到此为止。我不判断是谁在说谎——**因为我根本看不到中间发生了什么。** 我和那间房之间隔着至少两层我看不见的公司，这条链条上任何一层都可以对我说同一句「另一方拒绝了」，而我没有任何手段验证它。除非像这次一样，买张机票飞过去，站到柜台前面。
 
@@ -134,7 +149,7 @@
 
 我不知道这是理解错了还是别的什么。**我只能确认一件事：它没有回答我问的那个问题。**
 
-### 4.3 我要证据，得到的是「商业机密」
+### 4.3 我要证据，得到的答复是「我没有办法提供」
 
 我提的要求很简单（`evidence/03`）：
 
@@ -142,11 +157,47 @@
 
 邮件、聊天记录、通话录音、工单截图——任何一种形式都可以，**打码也行**。我只想知道酒店是怎么拒绝的。
 
-后来客服打来电话。电话里的答复是四个字：**商业机密**。
+后来客服打来电话（[`audio/01`](audio/01-客服来电.mp3) 02:29）：
+
+| | |
+|---|---|
+| 我 | 你一直说人家拒绝人家拒绝，**你要给我证据证明他们拒绝啊** |
+| **客服** | **那不好意思，我没有办法提供** |
+| 我 | 那你把证据拿给我呀，**我作为消费者，我要这个证据很过分吗？** |
+
+没有给理由，就是不提供。而在同一通电话的三十秒后，客服自己说了这么一句（02:57）：
+
+> **先生，每一通电话都是有录音的**，我代表携程来回复您的，好吗
+
+**如果携程真的多次致电酒店协商，那些通话录音就在它自己手里。**
+我要的从来不是什么秘密材料——只是它自己说存在的那些录音里的**任意一条**。
 
 **从头到尾，我没有拿到过任何一份材料。**
 
-### 4.4 承诺与兑现
+> **一处更正**：我此前说过电话里客服以「**商业机密**」为由拒绝提供证据。
+> 我把整通录音转写核对之后确认：**这四个字不在这段录音里**，原话是「我没有办法提供」。
+> 若确有其事，也是在另一次沟通中，我现在拿不出证据，**所以不作数**。这条更正保留在这里，不删。
+
+### 4.4 那张没有打出去的牌：「我们没有给酒店这样子的一个方案」
+
+电话里我提的是三赢方案的最后一步：既然你愿意补我 30%，**把其中 15%–20% 给酒店**，把改期促成，你自己还少赔。
+
+对方的回答是这段录音里最重要的一句（[`audio/01`](audio/01-客服来电.mp3) 00:57）：
+
+| | |
+|---|---|
+| 我 | 你既然愿意协商 30% 的赔偿，那请问，**为什么不能给酒店 15% 到 20%？** 这样你们也是赚的 |
+| **客服** | **我们没有给酒店这样子的一个方案。**人家酒店不同意改呀先生 |
+| 我 | 那你可以给他们这个方案呀，这样你们也赚更多钱，对不对 |
+| **客服** | 不好意思先生，**我没有办法理解您这样子的一个逻辑** |
+
+他没有说这个方案不成立。他说的是——**这个方案没有被提出过。**
+
+顺带交代那 30% 的性质（01:37）：「**我们给到你 30% 是基于情感的补偿，不涉及到任何的赔偿**」。
+`1650.95 × 30% ≈ 495 元`，而 07-26 书面答复里写的是「500 元现金补偿」。数字基本吻合，
+**我判断这是同一笔**——但这是我的推算，对方没有确认过。
+
+### 4.5 承诺与兑现
 
 | 承诺 | 出处 | 兑现 |
 |---|---|---|
@@ -189,12 +240,15 @@
 
 ### 录音
 
-两段录音存在，**尚未在本仓库发布**：
+两段录音在 [`audio/`](audio/)，**未剪辑、未拼接、未删减**，只做了格式转换。逐句文字稿见 [`audio/README.md`](audio/README.md)，机器转写的原始 `.srt` 一并放在旁边供逐句比对。
 
-1. **客服来电**——「商业机密」那句出自这通电话。
-2. **米兰酒店前台现场对话**——「没有人联系过我们」「订单来源 Expedia」出自这段。
+| 文件 | 内容 | 时长 | 关键原话 |
+|---|---|---|---|
+| [`01-客服来电.mp3`](audio/01-客服来电.mp3) | 携程客服来电 | 3:15 | **「我们没有给酒店这样子的一个方案」「那不好意思，我没有办法提供」「每一通电话都是有录音的」** |
+| [`02-米兰酒店前台.mp3`](audio/02-米兰酒店前台.mp3) | 米兰酒店前台当面核实 | 3:50 | **"We don't reject. We don't reject nothing."** / "I received the reservation from Expedia" |
 
-发布前需要先把**客服姓名与工号、酒店员工与其他客人的可识别信息**消音处理。处理完会补进 `audio/` 并在这里更新。在那之前，凡是只有录音支撑的说法，我已经在正文里标注了来源是录音而非截图。
+两段录音里都没有出现任何人的真实姓名、工号、电话号码或订单号，因此没有做消音处理。
+**电话录音里我的态度不好**（有「装蠢」这样的话），我没有删——删掉才是选择性呈现。
 
 ---
 
@@ -207,14 +261,20 @@
 - 我明确要求过对方出示「酒店拒绝」的证据
 - 客服书面承认「催促过主管，一直没有回应」
 - 07-26 书面答复的全文，包括 500 元单方面补偿
-- 酒店前台当面告诉我「没有人联系过我们」，订单来源显示为 Expedia
+- 客服在电话里拒绝提供证据，原话「我没有办法提供」，**没有给理由**
+- 客服在电话里说「**每一通电话都是有录音的**」——即它自己持有通话记录
+- 客服在电话里承认「**我们没有给酒店这样子的一个方案**」（指把补偿分一部分给酒店促成改期）
+- 客服把那 30% 定性为「**情感补偿**」，不涉及赔偿
+- 酒店前台当面**两次否认曾拒绝**（"We don't reject nothing" / "I don't refuse nothing"）
+- 订单由 **Expedia** 下达给酒店，房费也由 Expedia 结算，酒店从未见过携程的钱
 - **48 天里，没有任何一方向我出示过任何一份材料**
 
 **我不能确认的（我不下结论）：**
 
-- 携程到底有没有真的联系过酒店——我没有证据，双方的话对不上，但我无法判断是谁在说谎
+- 携程到底有没有通过 Expedia 或别的渠道联系过酒店——前台只能说他这边没收到，他不代表酒店的全部渠道；两边的话对不上，但我无法判断是谁在说谎
 - 有没有别的动机——我更没有证据
 - Expedia 在这条链条里具体做了什么——我从未与它直接接触过
+- 「商业机密」这个说法出自哪一次沟通——**已收录的录音里没有**，见 4.3 的更正
 
 ---
 
@@ -225,9 +285,15 @@
 | 项 | 说明 |
 |---|---|
 | 首次联系客服的确切日期 | 「48 天」是从投诉日 05-19 到入住日 07-06 算的。我实际联系客服**更早**，所以真实天数**只多不少**。取小的那个数。 |
-| 米兰现场核实的具体日期 | 只能确认是 7 月上旬到的意大利 |
 | 差价的精确金额 | 「一百来块」是约数，不是我当时算死的数 |
 | 那 500 元 | 我是否接受、是否到账，需要补一张凭据。正文「¥1650.95 一分没退」指的是**订单款项**，与这 500 元是两件事 |
+| 30% 与 500 元是不是同一笔 | `1650.95 × 30% ≈ 495`，与「500 元现金补偿」基本吻合，**这是我的推算**，对方没有确认过 |
+| 两个电话/对话的具体轮次 | 我与客服通过不止一次电话，本仓库只有其中一通的录音 |
+
+**两段录音的日期是怎么定的**（可自行核验）：录音文件的元数据里带着录音机写入的 `creation_time`（UTC）——
+`客服对话` 是 `2026-06-09T09:47:58Z`（北京时间 17:47），`前台对话` 是 `2026-07-05T10:24:35Z`（米兰夏令时 12:24）。
+后者与录音内容里前台说的「your reservation is from **tomorrow**」（入住日 07-06）**互相印证**，两个独立来源指向同一天。
+核验命令：`ffprobe -show_entries format_tags <原始 m4a>`（原始文件未入库，我保留着）。
 
 ---
 
@@ -243,7 +309,9 @@
 
 ## 十、打码说明与复现
 
-原始截图只做了两处处理，**对话内容一个字都没有改动、删减或重排**：
+### 截图
+
+只做了两处处理，**对话内容一个字都没有改动、删减或重排**：
 
 1. **订单号涂黑**——避免被用来反向定位账号
 2. **客服头像像素化**——头像是真人照片，属于与本案无关的个人隐私
@@ -259,6 +327,19 @@ python tools/mask.py    # 涂黑订单号 + 像素化头像，输出到 evidence
 
 两个脚本都很短，坐标全部写死在源码里，可以逐行核对处理了哪些像素。
 
+### 录音
+
+**没有做任何消音处理**，因为两段录音里都没有出现真实姓名、工号、电话号码或订单号。
+唯一的处理是格式转换（`m4a → 单声道 24kHz MP3`），为了能在网页里直接播放：
+
+```bash
+ffmpeg -i <原始.m4a> -ac 1 -ar 24000 -c:a libmp3lame -b:a 64k audio/xx.mp3
+```
+
+**未剪辑、未拼接、未删减，从第一秒到最后一秒。**
+文字稿由 `whisper.cpp` + `ggml-large-v3` 转写，机器原始输出（`.srt`）与我整理的文字稿一并入库，
+**请以音频为准，不要以任何转写为准，包括我的。**
+
 ---
 
 ## English summary
@@ -267,15 +348,23 @@ I mistakenly booked a hotel in **Milan** (Hotel Montecarlo, 6–9 July 2026, ¥1
 
 48 days before check-in, I asked Ctrip not for a refund but for a **date change** (to 3–6 July), explicitly offering to **pay the price difference**. That arrangement costs no party anything: the hotel keeps the full rate plus the difference and can resell the original nights; Ctrip keeps its commission plus commission on the difference; I get a room I can actually use.
 
-It never happened. Ctrip told me the hotel had refused. I asked, repeatedly, for **any evidence of that refusal** — email, chat log, ticket, call recording, redactions fine. Over the phone I was told it was a **"trade secret."** I received none.
+It never happened. Ctrip told me the hotel had refused. I asked, repeatedly, for **any evidence of that refusal** — email, chat log, ticket, call recording, redactions fine. On a recorded call (9 June 2026, [`audio/01`](audio/01-客服来电.mp3)) the agent's answer was simply *"I'm sorry, I cannot provide that"* — **no reason given**. In the same call the agent said two other things:
 
-In early July I went to the hotel's front desk in Milan and asked whether they had ever received a date-change request for my booking. The answer: **"No. Nobody has contacted us."** They turned the screen around: the booking's source was listed as **Expedia**, not Ctrip. Expedia had not contacted them either.
+- Asked why Ctrip wouldn't pass part of my compensation to the hotel to make the date change happen — cheaper for Ctrip, more revenue for the hotel — the agent replied: **"We did not give the hotel such a proposal."** Not that it wouldn't work. That it was never made.
+- **"Every single call is recorded."** So if Ctrip really did phone the hotel repeatedly, those recordings are in its own hands.
+
+On **5 July 2026**, the day before check-in, I went to the hotel's front desk in Milan and asked why they had rejected the change ([`audio/02`](audio/02-米兰酒店前台.mp3)):
+
+> **Me:** They say you reject. I just want to know why — why you reject?
+> **Front desk:** **We don't reject. We don't reject nothing.**
+
+He said it again two minutes later: *"This is the fact. I don't refuse nothing."* He also explained that the booking had reached him **from Expedia**, that the money came from Expedia, and that in his view Ctrip *"it's not possible to contact me, because I received the reservation from Expedia."*
 
 On 26 July Ctrip sent a written reply stating it had **"repeatedly explained the cancellation reason to the hotel"** and offered **¥500 in unilateral compensation**. Those two accounts — Ctrip's and the hotel's — cannot both be true. I do not claim to know which one is false, **because I cannot see what happened in between.**
 
 Outcome: the hotel got three empty nights and never collected the €28.5; Ctrip spent five agents' time, paid ¥500, and lost a customer; I lost ¥1650.95 and never used the room.
 
-All original screenshots are in [`evidence/`](evidence/) — order number blacked out and agent avatars pixelated, **conversation text unaltered**. If any party can produce records contradicting anything here, I will publish a correction.
+All original screenshots are in [`evidence/`](evidence/) — order number blacked out and agent avatars pixelated, **conversation text unaltered**. Both recordings are in [`audio/`](audio/), **uncut and unedited**, with machine transcripts. If any party can produce records contradicting anything here, I will publish a correction.
 
 ---
 

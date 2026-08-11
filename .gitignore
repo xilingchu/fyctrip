@@ -5,11 +5,10 @@ screenshot-cellphone/
 裁剪/
 裁剪-纯对话/
 
-# 未消音的录音 —— 处理完再手动加进 audio/
+# 原始录音（m4a/wav）不入库，仓库里发布的是 audio/ 下转好的 mp3
 *.m4a
 *.wav
-*.mp3
-!audio/*-已消音.*
+!audio/*.mp3
 
 __pycache__/
 *.pyc
