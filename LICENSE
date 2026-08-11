@@ -1,0 +1,20 @@
+本仓库中由我撰写的文字（README.md、evidence/README.md、tools/README.md）
+与工具代码（tools/*.py），以 Creative Commons Attribution 4.0 International
+(CC BY 4.0) 许可发布。
+
+    https://creativecommons.org/licenses/by/4.0/
+
+你可以自由转载、引用、改编，包括商业用途，只需注明出处。
+
+---
+
+关于截图（evidence/*.jpg）
+
+这些是我本人账号下的交易与客服会话记录的原始截图，其中包含携程 App 的
+界面元素与携程客服的发言。收录目的是为一次真实消费纠纷提供可核对的事实
+依据，属于对已发生事实的记录与引用，不用于商业目的，不构成对相关权利人
+商标或界面设计的授权。
+
+如相关方认为其中任何内容不宜公开，请提 issue 说明具体条目与理由，
+我会认真处理。同样地，如能提供材料反驳本仓库的任何一条陈述，
+我会公开更正并保留更正记录。

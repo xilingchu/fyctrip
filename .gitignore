@@ -1,0 +1,16 @@
+# 原始未打码截图 —— 绝不入库
+原始/
+raw/
+screenshot-cellphone/
+裁剪/
+裁剪-纯对话/
+
+# 未消音的录音 —— 处理完再手动加进 audio/
+*.m4a
+*.wav
+*.mp3
+!audio/*-已消音.*
+
+__pycache__/
+*.pyc
+.DS_Store
